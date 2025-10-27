@@ -4810,6 +4810,8 @@ input::-webkit-input-placeholder {
 .course-banner,
 .default-banner,
 .default-banner-about,
+.default-banner-policy,
+.default-banner-terms,
 .default-banner-contact {
     background-position: center center;
     background-size: cover;
@@ -4853,6 +4855,13 @@ input::-webkit-input-placeholder {
     }
     .default-banner-about {
         background-image: url(../images/home_slider_02_mobile.jpg);
+    }
+
+    .default-banner-policy {
+        background-image: url(../images/media-production-desktop.jpg);
+    }
+    .default-banner-terms {
+        background-image: url(../images/home_slider_03.jpg);
     }
     .default-banner-contact {
         background-image: url(../images/home_slider_03_mobile.jpg);
@@ -4972,6 +4981,13 @@ input::-webkit-input-placeholder {
     }
     .default-banner-about {
         background-image: url(../images/home_slider_02.jpg);
+    }
+    .default-banner-policy {
+        background-image: url(../images/media-production-desktop.jpg);
+    }
+
+    .default-banner-terms {
+        background-image: url(../images/home_slider_03.jpg);
     }
     .default-banner-contact {
         background-image: url(../images/home_slider_03.jpg);

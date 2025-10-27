@@ -1,16 +1,14 @@
 
 <?php include 'header.php'; ?>
 
-
+    <div class="default-banner-terms"></div>
     <div class="blog-single content-blog">
         <div class="container">
             <div class="row">
                 <div class="col-lg-12">
                     <div class="site-content clearfix">
                         <article class="post post-blog-single">
-                            <div class="featured-post post-img">
-                                <img src="images/terms.jpg" alt="images">
-                            </div>
+                            
 
                             <div class="content-blog-single">
                                 <div class="content-blog-single-inner">
